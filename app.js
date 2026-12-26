@@ -32,7 +32,7 @@ const PENGATURAN = {
   radiusTerbesar: 26,   // piksel, untuk nilai terbesar pada data
   // Warna tiap kategori. Kategori yang tidak terdaftar memakai warnaLain.
   warnaKategori: {
-    'Kabupaten': '#d95f02',
+    'Kabupaten': '#1e88e5',
     'Kota': '#7570b3',
     'Badan air': '#666666'
   },
